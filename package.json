@@ -1,0 +1,9 @@
+{
+  "name": "paradis-des-anges",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine de Paradis des Anges",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

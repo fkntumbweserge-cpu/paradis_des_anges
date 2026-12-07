@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://cdnjs.cloudflare.com; font-src https://cdnjs.cloudflare.com; script-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Paradis des Anges : crèche et maternelle à Gisozi, Kigali, depuis 2018.">
+  <title>Paradis des Anges | Crèche et Maternelle à Kigali</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <a href="#accueil" class="marque">
+      <img src="logo.png" alt="Logo Paradis des Anges" id="logo">
+      <i class="fa-solid fa-child-reaching" id="logo-secours" hidden aria-hidden="true"></i>
+      <span>Paradis des Anges</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#programmes">Programmes</a>
+      <a href="#inscription">Inscription</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <p class="sur-titre">Crèche et Maternelle à Gisozi, Kigali</p>
+      <h1>Paradis des Anges</h1>
+      <p>Un lieu où les tout-petits grandissent, jouent et apprennent en confiance.</p>
+      <a class="bouton" href="#inscription"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Demander une inscription</a>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos de nous</h2>
+      <p>L'école <strong>Paradis des Anges</strong> a ouvert ses portes le <strong>3 décembre 2018</strong> comme crèche et maternelle.</p>
+      <p class="compteur"><span id="annees">8</span> ans au service des enfants</p>
+    </section>
+
+    <section id="programmes">
+      <h2>Nos programmes</h2>
+      <div class="grille">
+        <article class="carte">
+          <i class="fa-solid fa-baby" aria-hidden="true"></i>
+          <h3>Crèche</h3>
+          <p>Accueil des tout-petits dans un cadre attentionné.</p>
+        </article>
+        <article class="carte">
+          <i class="fa-solid fa-shapes" aria-hidden="true"></i>
+          <h3>Maternelle</h3>
+          <p>Éveil, langage, jeux et préparation à l'école primaire.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="inscription">
+      <h2>Demande d'inscription</h2>
+      <form id="formulaire" novalidate>
+        <label for="parent">Nom du parent</label>
+        <input id="parent" required maxlength="80" autocomplete="name">
+
+        <label for="telephone">Téléphone</label>
+        <input id="telephone" type="tel" required maxlength="20" pattern="\+?[0-9 ]{9,18}" autocomplete="tel">
+
+        <label for="programme">Programme</label>
+        <select id="programme" required>
+          <option value="">Choisir…</option>
+          <option>Crèche</option>
+          <option>Maternelle</option>
+        </select>
+
+        <label for="message">Message (âge de l'enfant, questions)</label>
+        <textarea id="message" rows="4" maxlength="500"></textarea>
+
+        <button class="bouton" type="submit"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Préparer ma demande</button>
+        <p id="statut" role="status"></p>
+        <textarea id="resultat" rows="6" readonly hidden aria-label="Votre demande"></textarea>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Nous trouver</h2>
+      <ul class="contacts">
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Beretwari 669, Gasharu, Musezero, Gisozi, Gasabo, Kigali</li>
+        <li><i class="fa-brands fa-instagram" aria-hidden="true"></i> <a href="https://www.instagram.com/paradis.des.anges_" target="_blank" rel="noopener noreferrer">@paradis.des.anges_</a></li>
+        <li><i class="fa-solid fa-map" aria-hidden="true"></i> <a href="https://www.google.com/maps/search/?api=1&amp;query=Gasharu%2C+Gisozi%2C+Kigali" target="_blank" rel="noopener noreferrer">Voir le quartier sur la carte</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="annee">2026</span> Paradis des Anges. Tous droits réservés.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
